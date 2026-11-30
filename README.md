@@ -9,7 +9,7 @@ Static HTML, CSS and vanilla JavaScript — no build step, no bundler, no extern
 - `projects/index.html` — Projects index, served as `/projects/` (all project cards, Front Of House first)
 - `projects/front-of-house/index.html` — BEng Games Engineering game page, served as `/projects/front-of-house/` (screenshots, trailer slot, download section, requirements, controls, credits)
 - `projects/sustain-energy.html` — HND Graded Unit project page
-- `projects/ec-cinema.html` — HNC final project page (links to the public `cinema-hnc` repo)
+- `projects/ec-cinema.html` — HNC final project page (repo is private; code available on request)
 - `projects/bus-network.html` — BEng desktop route-planner project page
 - `projects/ai-ml-modules.html` — BEng Python AI / ML coursework page
 - `404.html` — Custom not-found page for GitHub Pages
@@ -40,7 +40,7 @@ python3 -m http.server 8080
 
 ## Replacing screenshot placeholders
 
-EC Cinema uses real screenshots from the public `cinema-hnc` repository. Sustain Energy uses screenshots from the HND Graded Unit assessment folder (hero plus a small gallery). The remaining project cards still use styled `.shot` window placeholders. When you are ready to add the others:
+EC Cinema uses real screenshots from the `cinema-hnc` repository (now private). Sustain Energy uses screenshots from the HND Graded Unit assessment folder (hero plus a small gallery). The remaining project cards still use styled `.shot` window placeholders. When you are ready to add the others:
 
 1. Save screenshots (suggested ~1600px wide PNG/WebP) under `assets/screenshots/` using these exact filenames:
    - `assets/screenshots/bus-network.png` (or `.webp`)
@@ -93,6 +93,6 @@ Replace `assets/Plinio_Hernandez_Martos_CV.pdf` using the exact same filename so
 ## Privacy notes
 
 - No phone number is included anywhere on the site.
-- Only `https://github.com/pliniomartos/cinema-hnc` is linked publicly as a project repository (the `https://github.com/pliniomartos` profile link stays in the footer and contact section).
+- No project repository is linked publicly; all coursework repos (including `cinema-hnc`) are private and offered on request. The `https://github.com/pliniomartos` profile link stays in the footer and contact section.
 - Front Of House source is private: never link, name or mention its repository, and do not offer it "on request". Only the Windows build will be published.
 - Sustain Energy, Bus Network App and AI / ML modules remain private and state **Code available on request**.
