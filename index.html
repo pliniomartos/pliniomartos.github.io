@@ -73,7 +73,7 @@
       <div class="header-actions">
         <nav class="nav" id="site-nav" aria-label="Primary">
           <a href="#about">About</a>
-          <a href="#projects">Projects</a>
+          <a href="projects/">Projects</a>
           <a href="#education">Education</a>
           <a href="#skills">Skills</a>
           <a href="#experience">Experience</a>
@@ -117,7 +117,7 @@
             customer-facing leadership.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-primary" href="projects/">View projects</a>
             <a class="btn btn-secondary" href="assets/Plinio_Hernandez_Martos_CV.pdf" download>Download CV</a>
             <a class="btn btn-secondary" href="#contact">Get in touch</a>
           </div>
@@ -242,11 +242,43 @@
           <p class="eyebrow">Selected work</p>
           <h2 id="projects-heading">Featured projects</h2>
           <p>
-            Full-stack web, desktop and machine learning work from college and university study.
-            EC Cinema is public on GitHub; other coursework repositories stay private and are available on request.
+            Games, full-stack web, desktop and machine learning work from college and university study.
+            Front Of House will have a playable Windows download on its page soon. EC Cinema is public on GitHub;
+            the other coursework repositories stay private and are available on request.
           </p>
         </div>
         <div class="projects-grid">
+
+          <article class="project-card">
+            <a class="shot-link" href="projects/front-of-house/">
+              <img class="shot-img"
+                   src="assets/screenshots/front-of-house.webp"
+                   alt="Front Of House during service in rush 2: a top-down restaurant floor drawn with simple shapes, with staff as coloured squares, guests as circles with patience bars, and a top bar showing the rush, score and reputation"
+                   width="1600" height="900"
+                   loading="lazy" decoding="async">
+            </a>
+            <div class="project-body">
+              <p class="project-meta">BEng · SET09121 Games Engineering</p>
+              <h3><a href="projects/front-of-house/">Front Of House</a></h3>
+              <p>Top-down 2D restaurant management game for Windows. Write ordered rule lists for four AI staff, then walk the floor as the Manager and cover whatever the rules miss.</p>
+              <ul class="tags" aria-label="Tech stack">
+                <li>C++17</li>
+                <li>SFML 2.6.2</li>
+                <li>Box2D v3.1.1</li>
+              </ul>
+              <div class="project-footer">
+                <p class="code-status">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 15V3"/>
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <path d="m7 10 5 5 5-5"/>
+                  </svg>
+                  Windows download coming soon
+                </p>
+                <a class="btn btn-primary btn-sm" href="projects/front-of-house/">View project</a>
+              </div>
+            </div>
+          </article>
 
           <article class="project-card">
             <a class="shot-link" href="projects/sustain-energy.html">
@@ -403,6 +435,9 @@
           </article>
 
         </div>
+        <p class="projects-more">
+          <a href="projects/">Browse all projects <span aria-hidden="true">→</span></a>
+        </p>
       </div>
     </section>
 
@@ -685,7 +720,7 @@
             <h3>Let’s talk about your team</h3>
             <p>
               If you are hiring in Edinburgh, the Lothians or remotely across the UK — or would like to
-              review source code for any private coursework project — send an email or connect on LinkedIn.
+              review source code for coursework projects marked as available on request — send an email or connect on LinkedIn.
             </p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="mailto:pliniohernandezmartos@gmail.com">Email me</a>

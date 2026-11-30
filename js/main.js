@@ -56,6 +56,44 @@
     }
   }
 
+  /* ---------- Optional video slots (e.g. project trailers) ----------
+     <div class="video-frame" data-youtube-id="" data-video-src="">…placeholder…</div>
+     Does nothing while both attributes are empty. */
+  document.querySelectorAll(".video-frame").forEach(function (frame) {
+    const youtubeId = (frame.getAttribute("data-youtube-id") || "").trim();
+    const videoSrc = (frame.getAttribute("data-video-src") || "").trim();
+    const title = frame.getAttribute("data-video-title") || "Video";
+    let media = null;
+
+    if (/^[A-Za-z0-9_-]{11}$/.test(youtubeId)) {
+      media = document.createElement("iframe");
+      media.src = "https://www.youtube-nocookie.com/embed/" + youtubeId;
+      media.title = title;
+      media.loading = "lazy";
+      media.allow = "accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      media.referrerPolicy = "strict-origin-when-cross-origin";
+      media.allowFullscreen = true;
+    } else if (videoSrc) {
+      media = document.createElement("video");
+      media.controls = true;
+      media.preload = "metadata";
+      media.playsInline = true;
+      media.setAttribute("aria-label", title);
+      const poster = (frame.getAttribute("data-video-poster") || "").trim();
+      if (poster) media.poster = poster;
+      const source = document.createElement("source");
+      source.src = videoSrc;
+      source.type = "video/mp4";
+      media.appendChild(source);
+    }
+
+    if (media) {
+      const placeholder = frame.querySelector(".video-placeholder");
+      if (placeholder) placeholder.remove();
+      frame.appendChild(media);
+    }
+  });
+
   /* ---------- Theme toggle ---------- */
   if (themeBtn) {
     const colorSchemeQuery = window.matchMedia("(prefers-color-scheme: dark)");

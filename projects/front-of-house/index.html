@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Front Of House — Plinio Hernandez Martos</title>
+  <meta name="description" content="Front Of House: a single-player, top-down 2D restaurant management game for Windows, written in C++17 with SFML 2.6.2 and Box2D v3.1.1. BEng Games Engineering project.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f8fa">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0f1a">
+  <link rel="canonical" href="https://pliniomartos.dev/projects/front-of-house/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Front Of House — Plinio Hernandez Martos">
+  <meta property="og:description" content="Top-down 2D restaurant management game for Windows. C++17, SFML 2.6.2, Box2D v3.1.1.">
+  <meta property="og:url" content="https://pliniomartos.dev/projects/front-of-house/">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:image" content="https://pliniomartos.dev/assets/screenshots/front-of-house.webp">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../../index.html" aria-label="Plinio Martos home">
+        <span class="logo-mark" aria-hidden="true">PM</span>
+        <span>Plinio Martos</span>
+      </a>
+      <div class="header-actions">
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="../../index.html#about">About</a>
+          <a href="../" class="is-current">Projects</a>
+          <a href="../../index.html#education">Education</a>
+          <a href="../../index.html#skills">Skills</a>
+          <a href="../../index.html#experience">Experience</a>
+          <a href="../../index.html#contact">Contact</a>
+          <a class="nav-cv" href="../../assets/Plinio_Hernandez_Martos_CV.pdf" download>CV</a>
+        </nav>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <svg class="icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6l-12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="project-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="../../index.html">Home</a></li>
+            <li><a href="../">Projects</a></li>
+            <li aria-current="page">Front Of House</li>
+          </ol>
+        </nav>
+        <p class="eyebrow">BEng · SET09121 Games Engineering · Edinburgh Napier University</p>
+        <h1>Front Of House</h1>
+        <p class="lede">
+          Front Of House is a single-player, top-down 2D restaurant management game for Windows, written in C++17
+          with SFML 2.6.2 and Box2D v3.1.1. The player writes ordered rule lists for four AI staff (Host, Waiter,
+          Runner and Bartender) and walks the floor as the Manager, covering whatever the rules miss. Guests arrive
+          in two-minute rushes. A run is won at 5,000 points, or lost when reputation reaches zero.
+        </p>
+        <ul class="tags" aria-label="Tech stack">
+          <li>C++17</li>
+          <li>SFML 2.6.2</li>
+          <li>Box2D v3.1.1</li>
+          <li>Windows</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">Windows download</a>
+          <a class="btn btn-secondary" href="../">All projects</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="detail-shot">
+          <figure class="shot-hero">
+            <img class="shot-img shot-img--lg"
+                 src="../../assets/screenshots/front-of-house.webp"
+                 alt="Front Of House during service in rush 2. A top-down restaurant floor drawn with simple shapes: the entrance on the left, tables, the bar and the pass. Staff are coloured squares and guests are circles with a patience bar. A top bar shows the rush, the score and reputation."
+                 width="1600" height="900">
+            <figcaption>Service in rush 2. The floor is drawn with SFML shapes: entrance on the left, tables, bar and the pass. Staff are coloured squares; guests are circles with a patience bar. The top bar shows the rush, the score and reputation.</figcaption>
+          </figure>
+          <div class="shot-gallery shot-gallery--16x9" aria-label="More Front Of House screenshots">
+            <figure>
+              <img src="../../assets/screenshots/front-of-house-editor.webp"
+                   alt="The rule editor before service with the Host tab open, showing an ordered list of rules, a decision-cost banner and a tip about the house defaults"
+                   width="1600" height="900" decoding="async">
+              <figcaption>Rule editor before service (Host tab), with the decision-cost banner and house-defaults tip</figcaption>
+            </figure>
+            <figure>
+              <img src="../../assets/screenshots/front-of-house-editor-service.webp"
+                   alt="The rule editor opened during service. The paused restaurant floor shows faintly behind the editor, and a side panel reports the score so far"
+                   width="1600" height="900" decoding="async">
+              <figcaption>Editor opened with R during service: the paused floor shows behind it, with the score so far</figcaption>
+            </figure>
+            <figure>
+              <img src="../../assets/screenshots/front-of-house-options.webp"
+                   alt="Options menu covering display settings, volumes and key remapping"
+                   width="1600" height="900" decoding="async">
+              <figcaption>Options: display, volumes and key remapping</figcaption>
+            </figure>
+            <figure>
+              <img src="../../assets/screenshots/front-of-house-end.webp"
+                   alt="End-of-run screen listing points by source, waits per stage of service, rules fired and high scores"
+                   width="1600" height="900" decoding="async">
+              <figcaption>End screen: points by source, waits per stage, rules fired and high scores</figcaption>
+            </figure>
+            <figure>
+              <img src="../../assets/screenshots/front-of-house-debug.webp"
+                   alt="F1 debug overlay during rush 2, drawing Box2D colliders and reach sensors over the floor, with a panel listing each staff member's current rule and task and the shared task board"
+                   width="1600" height="900" decoding="async">
+              <figcaption>F1 debug overlay: Box2D colliders and reach sensors, plus each staff member's rule, task and the task board</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <section class="video-section" aria-labelledby="trailer-heading">
+          <h2 id="trailer-heading">Trailer</h2>
+          <!--
+            TRAILER: the video does not exist yet. To add it, EITHER:
+
+            (a) Put the YouTube video ID in data-youtube-id below (the 11-character ID from the video URL).
+                js/main.js will swap the placeholder for the embed automatically. Or replace the whole
+                .video-placeholder div with this snippet (keep it inside .video-frame):
+
+                <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                        title="Front Of House trailer"
+                        loading="lazy"
+                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+
+            (b) Put an MP4 in the repo (e.g. ../../assets/video/front-of-house-trailer.mp4) and set
+                data-video-src to that path. Or replace the .video-placeholder div with:
+
+                <video controls preload="metadata" playsinline
+                       poster="../../assets/screenshots/front-of-house.webp">
+                  <source src="../../assets/video/front-of-house-trailer.mp4" type="video/mp4">
+                  Your browser cannot play this video.
+                </video>
+
+            Leave both attributes empty until the video exists.
+          -->
+          <div class="video-frame" data-youtube-id="" data-video-src="" data-video-title="Front Of House trailer">
+            <div class="video-placeholder">
+              <span class="video-placeholder-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="6 3 20 12 6 21 6 3"/>
+                </svg>
+              </span>
+              <p><strong>Trailer coming soon</strong></p>
+            </div>
+          </div>
+        </section>
+
+        <div class="detail-grid">
+          <div class="detail-main">
+            <section aria-labelledby="overview-heading">
+              <h2 id="overview-heading">Overview</h2>
+              <p>
+                Front Of House is set in a single restaurant layout. Before service, the player writes an ordered list
+                of condition/action rules for each of the four staff roles. During service the staff follow those rules,
+                and the player walks the floor as the Manager to cover the gaps the rules leave.
+              </p>
+              <p>
+                Guests arrive in two-minute rushes. A run is won at 5,000 points. It is lost when reputation reaches
+                zero, or when the score is negative after a 120-second warm-up.
+              </p>
+            </section>
+
+            <section aria-labelledby="features-heading">
+              <h2 id="features-heading">Key features</h2>
+              <ul class="feature-list">
+                <li>Ordered condition/action rule lists for the Host, Waiter, Runner and Bartender, edited before service or mid-service (opening the editor pauses play)</li>
+                <li>The Manager can take the highlighted task within one tile, or calm the most urgent group in reach</li>
+                <li>End screen with points by source, waits per stage of service, rules fired and saved high scores</li>
+                <li>Options for display, three volume levels and key remapping</li>
+                <li>F1 debug overlay showing Box2D colliders, reach sensors, each staff member's rule and task, and the task board</li>
+              </ul>
+            </section>
+
+            <section id="download" class="download-section" aria-labelledby="download-heading">
+              <h2 id="download-heading">Download</h2>
+              <p>For Windows 10 or 11, 64-bit. The downloads are not available yet.</p>
+              <!--
+                TODO: when the files are ready, put them in /downloads/front-of-house/ with these exact names,
+                then enable each button: add href + download, remove is-disabled, aria-disabled, tabindex and
+                the "Coming soon" label.
+                  Installer: href="../../downloads/front-of-house/FrontOfHouse-0.1.0-win64.exe" (served as /downloads/front-of-house/FrontOfHouse-0.1.0-win64.exe)
+                  ZIP:       href="../../downloads/front-of-house/FrontOfHouse-0.1.0-win64.zip" (served as /downloads/front-of-house/FrontOfHouse-0.1.0-win64.zip)
+              -->
+              <ul class="download-list">
+                <li class="download-item">
+                  <div class="download-info">
+                    <span class="download-name">Windows installer</span>
+                    <code>FrontOfHouse-0.1.0-win64.exe</code>
+                  </div>
+                  <a class="btn btn-primary btn-sm is-disabled" role="link" aria-disabled="true" tabindex="-1">
+                    Installer · Coming soon
+                  </a>
+                </li>
+                <li class="download-item">
+                  <div class="download-info">
+                    <span class="download-name">Portable ZIP <span class="download-size">(~3 MB)</span></span>
+                    <code>FrontOfHouse-0.1.0-win64.zip</code>
+                  </div>
+                  <a class="btn btn-secondary btn-sm is-disabled" role="link" aria-disabled="true" tabindex="-1">
+                    ZIP · Coming soon
+                  </a>
+                </li>
+              </ul>
+              <p class="download-note">
+                The files will be hosted on this site as static downloads (or moved to Cloudflare R2 later if they
+                grow too large). They will not be published as GitHub Releases.
+              </p>
+            </section>
+
+            <section aria-labelledby="requirements-heading">
+              <h2 id="requirements-heading">System requirements</h2>
+              <!-- TODO: add verified minimum hardware (RAM, disk, GPU) once they have been checked on a named test machine. GDD target was not verified. -->
+              <ul class="feature-list">
+                <li>Windows 10 or 11, 64-bit, with a keyboard and mouse</li>
+                <li>Written for 1080p at 60 fps. Resolutions of 1280×720, 1600×900 and 1920×1080; windowed, borderless or fullscreen; and VSync. The 1920×1080 view is letterboxed into the window.</li>
+              </ul>
+            </section>
+
+            <section aria-labelledby="controls-heading">
+              <h2 id="controls-heading">Controls</h2>
+              <p>
+                Keyboard and mouse is the supported way to play. The Manager is the purple square with a white outline.
+              </p>
+              <div class="table-wrap">
+                <table class="controls-table">
+                  <caption class="sr-only">Default keyboard controls</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Action</th>
+                      <th scope="col">Keyboard</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Move the Manager</td><td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></td></tr>
+                    <tr><td>Interact: do the highlighted task (within one tile)</td><td><kbd>E</kbd></td></tr>
+                    <tr><td>Calm the most urgent group in reach (3 seconds, once per group, restores 20 patience)</td><td><kbd>Q</kbd></td></tr>
+                    <tr><td>Pause</td><td><kbd>Esc</kbd></td></tr>
+                    <tr><td>Open the rule editor (pauses service)</td><td><kbd>R</kbd></td></tr>
+                    <tr><td>Toggle the debug overlay</td><td><kbd>F1</kbd></td></tr>
+                    <tr><td>Save a screenshot</td><td><kbd>F12</kbd></td></tr>
+                    <tr><td>Reorder a rule in the editor</td><td>Move buttons, or <kbd>Shift</kbd>+<kbd>Up</kbd> / <kbd>Shift</kbd>+<kbd>Down</kbd></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>Keyboard remapping covers nine floor actions, in Options.</p>
+              <p class="controls-note">
+                A controller also works in menus, the editor and on the floor, with fixed bindings. It has not been
+                tested on real hardware. <kbd>R</kbd> has no controller button; open the editor from the pause menu instead.
+              </p>
+              <!-- Optional: add a full controller binding table here once the default pad bindings have been verified on real hardware. -->
+            </section>
+
+            <section aria-labelledby="credits-heading">
+              <h2 id="credits-heading">Credits</h2>
+              <ul class="credits-list">
+                <li><a href="https://www.sfml-dev.org/" rel="noopener noreferrer" target="_blank">SFML 2.6.2</a> (Simple and Fast Multimedia Library), zlib/png licence</li>
+                <li><a href="https://box2d.org/" rel="noopener noreferrer" target="_blank">Box2D v3.1.1</a> by Erin Catto, MIT licence</li>
+                <li><a href="https://openal-soft.org/" rel="noopener noreferrer" target="_blank">OpenAL Soft</a> (<code>openal32.dll</code>), LGPL, shipped with SFML's audio module</li>
+                <li><a href="https://fonts.google.com/specimen/Roboto+Mono" rel="noopener noreferrer" target="_blank">Roboto Mono</a> by Christian Robertson, Apache License 2.0</li>
+                <li><a href="https://kenney.nl/" rel="noopener noreferrer" target="_blank">Kenney</a> sound packs, CC0 1.0: Interface Sounds, Impact Sounds, Casino Audio and Music Jingles</li>
+                <li>All other visuals are drawn in code with SFML shapes.</li>
+              </ul>
+            </section>
+          </div>
+
+          <aside class="detail-aside">
+            <div class="aside-card">
+              <h3>Role</h3>
+              <p>Sole developer.</p>
+            </div>
+            <div class="aside-card">
+              <h3>Context</h3>
+              <ul>
+                <li>Edinburgh Napier University</li>
+                <li>BEng Software Engineering</li>
+                <li>SET09121 Games Engineering</li>
+              </ul>
+            </div>
+            <div class="aside-card">
+              <h3>Tech stack</h3>
+              <ul class="tags">
+                <li>C++17</li>
+                <li>SFML 2.6.2</li>
+                <li>Box2D v3.1.1</li>
+                <li>Windows</li>
+              </ul>
+            </div>
+            <div class="aside-card">
+              <h3>Platform</h3>
+              <p>Windows 10 or 11, 64-bit. <a href="#download">Download coming soon</a>.</p>
+            </div>
+          </aside>
+        </div>
+
+        <nav class="more-projects" aria-label="More projects">
+          <a href="../">
+            <span>Overview</span>
+            ← Back to all projects
+          </a>
+          <a class="next" href="../sustain-energy.html">
+            <span>Next project</span>
+            Sustain Energy →
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Plinio Hernandez Martos · Edinburgh</p>
+      <div class="footer-links">
+        <a href="../../assets/Plinio_Hernandez_Martos_CV.pdf" download>Download CV</a>
+        <a href="mailto:pliniohernandezmartos@gmail.com">Email</a>
+        <a href="https://github.com/pliniomartos" rel="noopener noreferrer" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/pliniomartos" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../../js/main.js"></script>
+</body>
+</html>
