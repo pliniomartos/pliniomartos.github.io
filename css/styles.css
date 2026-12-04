@@ -2152,6 +2152,19 @@ html:not(.js) .nav-toggle {
   color: var(--text-subtle);
 }
 
+.detail-main .download-hash {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  color: var(--text-subtle);
+}
+
+.detail-main .download-hash code {
+  display: inline-block;
+  overflow-wrap: anywhere;
+  font-size: 0.78rem;
+}
+
+
 /* ---------- Controls table ---------- */
 .table-wrap {
   margin: 0 0 1rem;

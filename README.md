@@ -13,7 +13,7 @@ Static HTML, CSS and vanilla JavaScript — no build step, no bundler, no extern
 - `projects/bus-network.html` — BEng desktop route-planner project page
 - `projects/ai-ml-modules.html` — BEng Python AI / ML coursework page
 - `404.html` — Custom not-found page for GitHub Pages
-- `downloads/front-of-house/` — Static home for the Front Of House Windows builds (currently empty; see its `README.md`)
+- `downloads/front-of-house/` — Front Of House Windows installer (`FrontOfHouse-0.1.0-win64.exe`)
 - `css/styles.css` — Light/dark theme tokens, layout, components and responsive styles
 - `js/main.js` — Accessible mobile navigation, optional light/dark theme toggle, footer year and optional trailer embeds (`.video-frame`)
 - `assets/Plinio_Hernandez_Martos_CV.pdf` — Downloadable CV
@@ -33,8 +33,7 @@ python3 -m http.server 8080
 
 ## Front Of House downloads and trailer
 
-- **Downloads (TODO):** when `FrontOfHouse-0.1.0-win64.exe` and `FrontOfHouse-0.1.0-win64.zip` are ready, put them in `downloads/front-of-house/` with exactly those filenames, then enable the two buttons in the `#download` section of `projects/front-of-house/index.html` (add `href` + `download`; remove `is-disabled`, `aria-disabled`, `role="link"`, `tabindex="-1"` and the "Coming soon" labels). Also update the "Windows download coming soon" text on the Front Of House cards. Full steps in `downloads/front-of-house/README.md`.
-- **Hosting:** the builds are served as static files from this repository, or from Cloudflare R2 if they grow too large. They are never published as GitHub Releases.
+- **Downloads:** the Windows installer `FrontOfHouse-0.1.0-win64.exe` (version 0.1.0, 2.6 MB) is in `downloads/front-of-house/` and linked from the Front Of House page and project cards. There is no public ZIP. Hosted as a static file in this repository (or Cloudflare R2 if it grows too large), never as a GitHub Release.
 - **Trailer:** set `data-youtube-id` (11-character YouTube ID) or `data-video-src` (path to an MP4) on the `.video-frame` element on the Front Of House page and `js/main.js` swaps the placeholder for the player. Paste-in `<iframe>` and `<video>` snippets are in an HTML comment next to it.
 - **System requirements (TODO):** add minimum RAM, disk and GPU only after they have been checked on a named test machine.
 

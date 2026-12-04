@@ -213,37 +213,24 @@
 
             <section id="download" class="download-section" aria-labelledby="download-heading">
               <h2 id="download-heading">Download</h2>
-              <p>For Windows 10 or 11, 64-bit. The downloads are not available yet.</p>
-              <!--
-                TODO: when the files are ready, put them in /downloads/front-of-house/ with these exact names,
-                then enable each button: add href + download, remove is-disabled, aria-disabled, tabindex and
-                the "Coming soon" label.
-                  Installer: href="../../downloads/front-of-house/FrontOfHouse-0.1.0-win64.exe" (served as /downloads/front-of-house/FrontOfHouse-0.1.0-win64.exe)
-                  ZIP:       href="../../downloads/front-of-house/FrontOfHouse-0.1.0-win64.zip" (served as /downloads/front-of-house/FrontOfHouse-0.1.0-win64.zip)
-              -->
+              <p>Version 0.1.0 for Windows 10 or 11, 64-bit.</p>
               <ul class="download-list">
                 <li class="download-item">
                   <div class="download-info">
-                    <span class="download-name">Windows installer</span>
+                    <span class="download-name">Windows installer <span class="download-size">2.6 MB</span></span>
                     <code>FrontOfHouse-0.1.0-win64.exe</code>
                   </div>
-                  <a class="btn btn-primary btn-sm is-disabled" role="link" aria-disabled="true" tabindex="-1">
-                    Installer · Coming soon
-                  </a>
-                </li>
-                <li class="download-item">
-                  <div class="download-info">
-                    <span class="download-name">Portable ZIP <span class="download-size">(~3 MB)</span></span>
-                    <code>FrontOfHouse-0.1.0-win64.zip</code>
-                  </div>
-                  <a class="btn btn-secondary btn-sm is-disabled" role="link" aria-disabled="true" tabindex="-1">
-                    ZIP · Coming soon
+                  <a class="btn btn-primary btn-sm" href="../../downloads/front-of-house/FrontOfHouse-0.1.0-win64.exe" download>
+                    Download installer
                   </a>
                 </li>
               </ul>
+              <p class="download-hash">
+                SHA-256: <code>90a763e4a9bd6b8cca3692d0bdb8df9762b91908e7f867cafdc7f83ba263728e</code>
+              </p>
               <p class="download-note">
-                The files will be hosted on this site as static downloads (or moved to Cloudflare R2 later if they
-                grow too large). They will not be published as GitHub Releases.
+                The installer is hosted on this site as a static download (or can be moved to Cloudflare R2 later if it
+                grows too large). It is not published as a GitHub Release.
               </p>
             </section>
 
@@ -327,7 +314,7 @@
             </div>
             <div class="aside-card">
               <h3>Platform</h3>
-              <p>Windows 10 or 11, 64-bit. <a href="#download">Download coming soon</a>.</p>
+              <p>Windows 10 or 11, 64-bit. <a href="#download">Download installer, version 0.1.0</a>.</p>
             </div>
           </aside>
         </div>
